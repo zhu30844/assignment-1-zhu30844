@@ -4,7 +4,7 @@ writefile=$1
 writestr=$2
 varnum=$#
 if [ "$varnum" -ne "2" ]; then 
-    echo "Place enter two paras"
+    echo "Please enter two paras"
     exit 1
 fi
 
